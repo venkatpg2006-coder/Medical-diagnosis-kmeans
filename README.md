@@ -58,3 +58,5 @@ medical-diagnosis-kmeans/
 ## Tech Stack
 - Python, NumPy, Pandas, Matplotlib, Scikit-learn (PCA + preprocessing only)
 - Custom K-Means from scratch
+
+![Results](results.png)
